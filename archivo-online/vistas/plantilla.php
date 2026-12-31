@@ -7,7 +7,8 @@ $enlace = fn(string $ruta, string $texto) => '<a href="' . $ruta . '"' . ($aqui 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= $titulo === 'Archivo Online' ? 'Archivo Online' : e($titulo) . ' · Archivo Online' ?></title>
 <meta name="description" content="Comparte y encuentra apuntes, guías y trabajos universitarios por carrera, semestre y materia.">
-<link rel="icon" href="/assets/icono.png">
+<link rel="icon" type="image/svg+xml" href="/assets/icono.svg">
+<link rel="apple-touch-icon" href="/assets/icono.png">
 <link rel="stylesheet" href="/assets/estilos.css">
 <script src="/assets/app.js" defer></script>
 </head>
@@ -15,7 +16,7 @@ $enlace = fn(string $ruta, string $texto) => '<a href="' . $ruta . '"' . ($aqui 
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cabecera">
   <div class="ancho">
-    <a class="logo" href="/"><img src="/assets/logo.png" alt="Archivo Online" width="574" height="194"></a>
+    <a class="logo" href="/"><img src="/assets/logo.svg" alt="Archivo Online" width="410" height="96"></a>
     <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu" aria-label="Principal">
       <?= $enlace('/documentos', 'Documentos') ?>
